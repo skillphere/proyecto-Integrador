@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Preguntas Frecuentes - SkillSphere</title>
+  <link rel="stylesheet" href="faq.css" />
+</head>
+
+<body>
+  <!-- Navegación principal -->
+  <section class="botones-principales">
+    <br>
+    <h1>SkillSphere</h1>
+    <br>
+    <a href="index.html" class="boton rosa">INICIO</a>
+    <a href="index8.html" class="boton rosa">NUESTRAS SEDES</a>
+    <a href="index2.html" class="boton lila">QUIÉNES SOMOS</a> 
+    <a href="index5.html" class="boton amarillo">SERVICIOS</a>
+    <a href="index6.html" class="boton lila">BOLSA DE EMPLEO</a>
+    <a href="index7.html" class="boton amarillo">NOTICIAS</a>
+    <a href="index1.html" class="boton rosa">HOJA DE VIDA</a>
+    <a href="index4.html" class="boton lila">INSCRIPCIÓN A CURSOS</a>
+    <a href="index9.html" class="boton rosa">SOPORTE TÉCNICO</a>
+  </section>
+
+  <!-- Contenido principal -->
+  <div class="faq-container">
+    <h1>Preguntas Frecuentes</h1>
+
+    <div class="faq-item">
+      <button class="faq-question">¿Cómo me inscribo en un curso?</button>
+      <div class="faq-answer">
+        <p>Para inscribirte, ve a la sección "Cursos", elige el que te interese y haz clic en "Inscribirse". Sigue las instrucciones en pantalla.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">¿Dónde puedo ver mi progreso?</button>
+      <div class="faq-answer">
+        <p>Ingresa a tu perfil y en la sección "Progreso" podrás ver el avance de cada curso en el que estás inscrito.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">¿Cómo contacto al soporte técnico?</button>
+      <div class="faq-answer">
+        <p>Puedes escribirnos a soporte@skillsphere.com o comunicarte a la línea 604 00 00 en horario laboral.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">¿Puedo cancelar mi inscripción?</button>
+      <div class="faq-answer">
+        <p>Sí, puedes cancelar desde tu perfil en la sección de "Cursos inscritos", seleccionando el curso y eligiendo "Cancelar inscripción".</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script de interacción FAQ -->
+  <script>
+    const preguntas = document.querySelectorAll(".faq-question");
+    preguntas.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        btn.classList.toggle("activo");
+        const respuesta = btn.nextElementSibling;
+        respuesta.style.display = respuesta.style.display === "block" ? "none" : "block";
+      });
+    });
+  </script>
+
+  <!-- Footer -->
+  <footer>
+    <h3>CONTÁCTENOS</h3>
+    <p>Email: gmail@SkillSphere.com</p>
+    <p>Teléfono: 604 00 00</p>
+    <p>Carrera 00 # 00 - 00, piso 15 oficina 102</p>
+    <p>Horario de atención: Lunes a sábado de 8 a.m a 5 p.m</p>
+  </footer>
+
+</body>
+</html>
+

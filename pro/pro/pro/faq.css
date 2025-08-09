@@ -1,0 +1,110 @@
+/* Tipografía base */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+  color: black;
+}
+
+/* Contenedor de las preguntas frecuentes */
+.faq-container {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.faq-container h1 {
+  text-align: center;
+  color: black;
+  margin-bottom: 2rem;
+}
+
+/* Cada ítem de pregunta */
+.faq-item {
+  margin-bottom: 1.5rem;
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  background-color: #f4a7a7;
+  border: none;
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.faq-question:hover {
+  background-color: #f4a7a7;
+}
+
+.faq-answer {
+  display: none;
+  padding: 1rem;
+  background-color: #f2f2f2;
+  border-left: 4px solid #f4a7a7;
+  border-radius: 5px;
+  margin-top: 0.5rem;
+}
+
+/* Botones principales */
+.botones-principales {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding: 1.5rem;
+  background-color: #f4a7a7;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.boton {
+  padding: 12px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  color: #333;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+  min-width: 150px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.boton:hover {
+  transform: translateY(-3px);
+}
+
+/* Colores de botones */
+.rosa {
+  background-color: pink;
+}
+
+.lila {
+  background-color: plum;
+}
+
+.amarillo {
+  background-color: gold;
+}
+
+/* Footer */
+footer {
+  background-color: #f4a7a7;
+  padding: 2rem;
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+footer h3 {
+  margin-bottom: 1rem;
+  color: black;
+}

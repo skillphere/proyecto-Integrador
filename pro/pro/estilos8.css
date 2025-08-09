@@ -1,0 +1,125 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+header {
+  background-color: #f4a7a7;
+  color: black;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 2rem;
+  background-color: #f4a7a7;
+  margin: 1rem auto;
+  max-width: 800px;
+  border-radius: 8px;
+}
+
+.sede {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border-left: 5px solid #f4a7a7;
+  background-color: #f4f4f4;
+}
+
+footer {
+  background-color: #f4a7a7;
+  color: black;
+  text-align: center;
+  padding: 1rem;
+}
+.botones-principales {
+  text-align: center;
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.boton {
+  text-decoration: none;
+  display: inline-block;
+  padding: 15px 20px;
+  border-radius: 8px; /* Ya no es circular */
+  color: white;
+  font-weight: bold;
+  width: auto;
+  min-width: 150px;
+  text-align: center;
+}
+
+.rosa {
+  background-color: pink;
+  color: #333;
+}
+
+.lila {
+  background-color: plum;
+  color: #333;
+}
+
+.amarillo {
+  background-color: gold;
+  color: #333;
+}
+
+
+.categorias {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.categorias button {
+    display: block;
+    width: 200px;
+    margin: 5px auto;
+    padding: 10px;
+    background-color: #f4a7a7;
+    border: none;
+    border-radius: 5px;
+}
+
+.login {
+    text-align: center;
+    margin: 20px;
+}
+
+.login input {
+    display: block;
+    width: 200px;
+    margin: 10px auto;
+    padding: 10px;
+}
+
+.boton-ingresar {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+footer {
+    background-color: #f4a7a7;
+    padding: 20px;
+    text-align: center;
+}
